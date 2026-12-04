@@ -7,18 +7,18 @@
     "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/karl-lagerfeld/"
   },
   {
+    "brand": "Gap",
+    "discount_percent": 60,
+    "title": "Almost Everything 40-60% Off*",
+    "categories": "Children, Clothing, Black Friday",
+    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/gap--percent/"
+  },
+  {
     "brand": "Maje",
     "discount_percent": 50,
     "title": "50% off*",
     "categories": "Accessories & Bags, Clothing, Footwear, Womenswear",
     "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/maje/"
-  },
-  {
-    "brand": "ecco",
-    "discount_percent": 50,
-    "title": "Up to 50% off*",
-    "categories": "Accessories & Bags, Footwear",
-    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/ecco/"
   },
   {
     "brand": "Jimmy Choo",
@@ -28,18 +28,18 @@
     "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/jimmy-choo/"
   },
   {
-    "brand": "Michael Kors",
-    "discount_percent": 25,
-    "title": "Black Friday - Additional 25% off*",
-    "categories": "Accessories & Bags, Clothing, Gifting , Jewellery & Watches",
-    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/michaelkorsoffer/"
+    "brand": "Lacoste",
+    "discount_percent": 10,
+    "title": "Additional 10% off on top of sale price*",
+    "categories": "Accessories & Bags, Clothing, Footwear",
+    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/lacoste/"
   },
   {
-    "brand": "Swarovski",
-    "discount_percent": 20,
-    "title": "Take an extra 20% off*",
-    "categories": "Jewellery & Watches",
-    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/swarovski/"
+    "brand": "Guess",
+    "discount_percent": null,
+    "title": "Something for Everyone",
+    "categories": "Accessories & Bags, Clothing, Footwear, Gifting , Menswear, Womenswear",
+    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/guess/"
   },
   {
     "brand": "Harry Rosen",
@@ -49,18 +49,18 @@
     "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/harry-rosen/"
   },
   {
+    "brand": "Pandora",
+    "discount_percent": null,
+    "title": "Pandora Free Bracelet Event",
+    "categories": "Jewellery & Watches",
+    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/pandora2/"
+  },
+  {
     "brand": "QE Home",
     "discount_percent": null,
     "title": "Cozy Holiday Gifts from $10 🎄",
     "categories": "Gifting , Home",
     "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/qe-home/"
-  },
-  {
-    "brand": "Samsonite",
-    "discount_percent": null,
-    "title": "BLACK FRIDAY STARTS NOW",
-    "categories": "Accessories & Bags, Bags & Small Leather Goods, Travel Goods",
-    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/samsonite3/"
   },
   {
     "brand": "Samsonite",
