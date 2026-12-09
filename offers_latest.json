@@ -1,12 +1,5 @@
 [
   {
-    "brand": "Gap",
-    "discount_percent": 60,
-    "title": "Almost Everything 40-60% Off*",
-    "categories": "Children, Clothing, Black Friday",
-    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/gap--percent/"
-  },
-  {
     "brand": "Maje",
     "discount_percent": 50,
     "title": "50% off*",
@@ -68,5 +61,12 @@
     "title": "Too Good to Re-Gift",
     "categories": "Accessories & Bags",
     "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/samsonite/"
+  },
+  {
+    "brand": "Samsonite",
+    "discount_percent": null,
+    "title": "BLACK FRIDAY STARTS NOW",
+    "categories": "Accessories & Bags, Bags & Small Leather Goods, Travel Goods",
+    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/samsonite3/"
   }
 ]
