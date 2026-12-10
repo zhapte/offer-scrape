@@ -1,5 +1,26 @@
 [
   {
+    "brand": "Gap",
+    "discount_percent": 70,
+    "title": "Almost Everything 50-70% Off*",
+    "categories": "Children, Clothing, Black Friday",
+    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/gap--percent/"
+  },
+  {
+    "brand": "Karl Lagerfeld Paris",
+    "discount_percent": 70,
+    "title": "Luxe Looks: Up To 70% Off at Karl Lagerfeld Paris",
+    "categories": "Accessories & Bags, Clothing, Footwear, Menswear, Womenswear",
+    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/karl-lagerfeld/"
+  },
+  {
+    "brand": "Lindt",
+    "discount_percent": 55,
+    "title": "Save 55% on LINDOR Pick & Mix!*",
+    "categories": "Gifting , Confectionery, Black Friday",
+    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/lindt/"
+  },
+  {
     "brand": "Maje",
     "discount_percent": 50,
     "title": "50% off*",
@@ -35,38 +56,17 @@
     "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/harry-rosen/"
   },
   {
+    "brand": "Kate Spade",
+    "discount_percent": null,
+    "title": "Last Minute Gifts!",
+    "categories": "Accessories & Bags, Clothing, Footwear, Gifting , Jewellery & Watches",
+    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/kate-spade/"
+  },
+  {
     "brand": "Pandora",
     "discount_percent": null,
     "title": "Pandora Free Bracelet Event",
     "categories": "Jewellery & Watches",
     "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/pandora2/"
-  },
-  {
-    "brand": "Psycho Bunny",
-    "discount_percent": null,
-    "title": "Leave your mark on the holidays",
-    "categories": "Clothing, Menswear",
-    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/psycho-bunny/"
-  },
-  {
-    "brand": "QE Home",
-    "discount_percent": null,
-    "title": "Cozy Holiday Gifts from $10 🎄",
-    "categories": "Gifting , Home",
-    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/qe-home/"
-  },
-  {
-    "brand": "Samsonite",
-    "discount_percent": null,
-    "title": "Too Good to Re-Gift",
-    "categories": "Accessories & Bags",
-    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/samsonite/"
-  },
-  {
-    "brand": "Samsonite",
-    "discount_percent": null,
-    "title": "BLACK FRIDAY STARTS NOW",
-    "categories": "Accessories & Bags, Bags & Small Leather Goods, Travel Goods",
-    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/samsonite3/"
   }
 ]
