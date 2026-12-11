@@ -28,6 +28,13 @@
     "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/maje/"
   },
   {
+    "brand": "Unknown",
+    "discount_percent": 50,
+    "title": "50% off Storewide*",
+    "categories": "Black Friday",
+    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/icebreaker/"
+  },
+  {
     "brand": "Jimmy Choo",
     "discount_percent": 25,
     "title": "Additional 25% off*",
@@ -44,7 +51,7 @@
   {
     "brand": "Guess",
     "discount_percent": null,
-    "title": "Something for Everyone",
+    "title": "Gifts Worth Giving",
     "categories": "Accessories & Bags, Clothing, Footwear, Gifting , Menswear, Womenswear",
     "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/guess/"
   },
@@ -61,12 +68,5 @@
     "title": "Last Minute Gifts!",
     "categories": "Accessories & Bags, Clothing, Footwear, Gifting , Jewellery & Watches",
     "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/kate-spade/"
-  },
-  {
-    "brand": "Pandora",
-    "discount_percent": null,
-    "title": "Pandora Free Bracelet Event",
-    "categories": "Jewellery & Watches",
-    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/pandora2/"
   }
 ]
