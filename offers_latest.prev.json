@@ -7,13 +7,6 @@
     "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/gap--percent/"
   },
   {
-    "brand": "Karl Lagerfeld Paris",
-    "discount_percent": 70,
-    "title": "Luxe Looks: Up To 70% Off at Karl Lagerfeld Paris",
-    "categories": "Accessories & Bags, Clothing, Footwear, Menswear, Womenswear",
-    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/karl-lagerfeld/"
-  },
-  {
     "brand": "Lindt",
     "discount_percent": 55,
     "title": "Save 55% on LINDOR Pick & Mix!*",
@@ -56,17 +49,24 @@
     "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/guess/"
   },
   {
-    "brand": "Harry Rosen",
-    "discount_percent": null,
-    "title": "Sweaters at $99*",
-    "categories": "Clothing, Footwear, Menswear",
-    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/harry-rosen/"
-  },
-  {
     "brand": "Kate Spade",
     "discount_percent": null,
     "title": "Last Minute Gifts!",
     "categories": "Accessories & Bags, Clothing, Footwear, Gifting , Jewellery & Watches",
     "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/kate-spade/"
+  },
+  {
+    "brand": "Pandora",
+    "discount_percent": null,
+    "title": "Pandora Free Bracelet Event",
+    "categories": "Jewellery & Watches",
+    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/pandora2/"
+  },
+  {
+    "brand": "Psycho Bunny",
+    "discount_percent": null,
+    "title": "Leave your mark on the holidays",
+    "categories": "Clothing, Menswear",
+    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/psycho-bunny/"
   }
 ]
