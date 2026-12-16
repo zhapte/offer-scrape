@@ -49,13 +49,6 @@
     "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/guess/"
   },
   {
-    "brand": "Kate Spade",
-    "discount_percent": null,
-    "title": "Last Minute Gifts!",
-    "categories": "Accessories & Bags, Clothing, Footwear, Gifting , Jewellery & Watches",
-    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/kate-spade/"
-  },
-  {
     "brand": "Pandora",
     "discount_percent": null,
     "title": "Pandora Free Bracelet Event",
@@ -63,10 +56,17 @@
     "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/pandora2/"
   },
   {
-    "brand": "Psycho Bunny",
+    "brand": "QE Home",
     "discount_percent": null,
-    "title": "Leave your mark on the holidays",
-    "categories": "Clothing, Menswear",
-    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/psycho-bunny/"
+    "title": "Buy Now, Pay Later: Cozy Holiday Gifts 🎁",
+    "categories": "Gifting , Home",
+    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/qe-home/"
+  },
+  {
+    "brand": "Samsonite",
+    "discount_percent": null,
+    "title": "Too Good to Re-Gift",
+    "categories": "Accessories & Bags",
+    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/samsonite/"
   }
 ]
