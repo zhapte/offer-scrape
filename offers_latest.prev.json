@@ -1,12 +1,5 @@
 [
   {
-    "brand": "Gap",
-    "discount_percent": 70,
-    "title": "Almost Everything 50-70% Off*",
-    "categories": "Children, Clothing, Black Friday",
-    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/gap--percent/"
-  },
-  {
     "brand": "Lindt",
     "discount_percent": 55,
     "title": "Save 55% on LINDOR Pick & Mix!*",
@@ -33,6 +26,13 @@
     "title": "Additional 25% off*",
     "categories": "Luxury, Accessories & Bags, Clothing, Footwear",
     "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/jimmy-choo/"
+  },
+  {
+    "brand": "Swarovski",
+    "discount_percent": 20,
+    "title": "Take an extra 20% off*",
+    "categories": "Jewellery & Watches",
+    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/swarovski/"
   },
   {
     "brand": "Lacoste",
