@@ -1,5 +1,19 @@
 [
   {
+    "brand": "Fossil",
+    "discount_percent": 70,
+    "title": "Up to 70 % off*",
+    "categories": "Accessories & Bags, Jewellery & Watches, Watches",
+    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/fossil/"
+  },
+  {
+    "brand": "Gap",
+    "discount_percent": 70,
+    "title": "Almost Everything 50-70% Off*",
+    "categories": "Children, Clothing, Black Friday",
+    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/gap--percent/"
+  },
+  {
     "brand": "Lindt",
     "discount_percent": 55,
     "title": "Save 55% on LINDOR Pick & Mix!*",
@@ -21,52 +35,38 @@
     "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/icebreaker/"
   },
   {
-    "brand": "Swarovski",
+    "brand": "Armani",
+    "discount_percent": 30,
+    "title": "30% off entire purchase*",
+    "categories": "Luxury, Menswear, Womenswear",
+    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/armani/"
+  },
+  {
+    "brand": "Jimmy Choo",
+    "discount_percent": 25,
+    "title": "Additional 25% off*",
+    "categories": "Luxury, Accessories & Bags, Clothing, Footwear",
+    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/jimmy-choo/"
+  },
+  {
+    "brand": "Arc'teryx",
     "discount_percent": 20,
-    "title": "Take an extra 20% off*",
-    "categories": "Jewellery & Watches",
-    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/swarovski/"
+    "title": "Extra 20% off select gear*",
+    "categories": "Accessories & Bags, Clothing, Footwear, Sportswear",
+    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/arcteryx/"
   },
   {
-    "brand": "Pandora",
+    "brand": "Guess",
     "discount_percent": null,
-    "title": "Pandora Free Bracelet Event",
-    "categories": "Jewellery & Watches",
-    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/pandora2/"
+    "title": "Gifts Worth Giving",
+    "categories": "Accessories & Bags, Clothing, Footwear, Gifting , Menswear, Womenswear",
+    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/guess/"
   },
   {
-    "brand": "QE Home",
+    "brand": "Harry Rosen",
     "discount_percent": null,
-    "title": "Boxing Week Starts Now!",
-    "categories": "Gifting , Home",
-    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/qe-home/"
-  },
-  {
-    "brand": "Samsonite",
-    "discount_percent": null,
-    "title": "Too Good to Re-Gift",
-    "categories": "Accessories & Bags",
-    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/samsonite/"
-  },
-  {
-    "brand": "The Cosmetics Company Store",
-    "discount_percent": null,
-    "title": "Holiday Hustle Gift With Purchase",
-    "categories": "Beauty, Gifting",
-    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/the-cosmetics-company-store22/"
-  },
-  {
-    "brand": "The Cosmetics Company Store",
-    "discount_percent": null,
-    "title": "MORE BUNDLES, MORE BEAUTY GIFT WITH PURCHASE*",
-    "categories": "Beauty, Black Friday",
-    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/the-cosmetics-company-store2/"
-  },
-  {
-    "brand": "The Cosmetics Company Store",
-    "discount_percent": null,
-    "title": "HOLIDAY PASSPORT",
-    "categories": "Beauty",
-    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/the-cosmetics-company-store/"
+    "title": "BOXING WEEK SALE",
+    "categories": "Clothing, Footwear, Menswear",
+    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/harry-rosen/"
   }
 ]
