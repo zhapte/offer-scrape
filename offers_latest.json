@@ -14,18 +14,11 @@
     "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/gap--percent/"
   },
   {
-    "brand": "Lindt",
-    "discount_percent": 55,
-    "title": "Save 55% on LINDOR Pick & Mix!*",
-    "categories": "Gifting , Confectionery, Black Friday",
-    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/lindt/"
-  },
-  {
-    "brand": "Maje",
-    "discount_percent": 50,
-    "title": "50% off*",
-    "categories": "Accessories & Bags, Clothing, Footwear, Womenswear",
-    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/maje/"
+    "brand": "Hour Passion",
+    "discount_percent": 60,
+    "title": "Up to 60% off*",
+    "categories": "Luxury, Jewellery & Watches",
+    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/hourpassionoffer/"
   },
   {
     "brand": "Unknown",
@@ -68,5 +61,12 @@
     "title": "BOXING WEEK SALE",
     "categories": "Clothing, Footwear, Menswear",
     "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/harry-rosen/"
+  },
+  {
+    "brand": "Kate Spade",
+    "discount_percent": null,
+    "title": "Boxing Week starts now at Kate Spade New York McArthurGlen!",
+    "categories": "Accessories & Bags, Clothing, Footwear, Gifting , Jewellery & Watches",
+    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/kate-spade/"
   }
 ]
