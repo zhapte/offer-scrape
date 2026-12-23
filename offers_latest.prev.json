@@ -1,17 +1,24 @@
 [
   {
+    "brand": "Gap",
+    "discount_percent": 75,
+    "title": "Great Gap Sale Up to 75% Off*",
+    "categories": "Children, Clothing, Black Friday",
+    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/gap--percent/"
+  },
+  {
+    "brand": "Browns",
+    "discount_percent": 70,
+    "title": "Up to 70% off*",
+    "categories": "Accessories & Bags, Footwear",
+    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/browns/"
+  },
+  {
     "brand": "Fossil",
     "discount_percent": 70,
     "title": "Up to 70 % off*",
     "categories": "Accessories & Bags, Jewellery & Watches, Watches",
     "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/fossil/"
-  },
-  {
-    "brand": "Gap",
-    "discount_percent": 70,
-    "title": "Almost Everything 50-70% Off*",
-    "categories": "Children, Clothing, Black Friday",
-    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/gap--percent/"
   },
   {
     "brand": "Hour Passion",
@@ -47,13 +54,6 @@
     "title": "Extra 20% off select gear*",
     "categories": "Accessories & Bags, Clothing, Footwear, Sportswear",
     "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/arcteryx/"
-  },
-  {
-    "brand": "Guess",
-    "discount_percent": null,
-    "title": "Gifts Worth Giving",
-    "categories": "Accessories & Bags, Clothing, Footwear, Gifting , Menswear, Womenswear",
-    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/guess/"
   },
   {
     "brand": "Harry Rosen",
