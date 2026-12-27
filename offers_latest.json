@@ -49,6 +49,13 @@
     "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/jimmy-choo2/"
   },
   {
+    "brand": "Jimmy Choo",
+    "discount_percent": 25,
+    "title": "25% off*",
+    "categories": "",
+    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/jimmy-choo3/"
+  },
+  {
     "brand": "Arc'teryx",
     "discount_percent": 20,
     "title": "Extra 20% off select gear*",
@@ -61,12 +68,5 @@
     "title": "BOXING WEEK SALE",
     "categories": "Clothing, Footwear, Menswear",
     "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/harry-rosen/"
-  },
-  {
-    "brand": "Kate Spade",
-    "discount_percent": null,
-    "title": "Boxing Week starts now at Kate Spade New York McArthurGlen!",
-    "categories": "Accessories & Bags, Clothing, Footwear, Gifting , Jewellery & Watches",
-    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/kate-spade/"
   }
 ]
