@@ -14,13 +14,6 @@
     "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/browns/"
   },
   {
-    "brand": "Fossil",
-    "discount_percent": 70,
-    "title": "Up to 70 % off*",
-    "categories": "Accessories & Bags, Jewellery & Watches, Watches",
-    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/fossil/"
-  },
-  {
     "brand": "Hour Passion",
     "discount_percent": 60,
     "title": "Up to 60% off*",
@@ -61,6 +54,13 @@
     "title": "Extra 20% off select gear*",
     "categories": "Accessories & Bags, Clothing, Footwear, Sportswear",
     "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/arcteryx/"
+  },
+  {
+    "brand": "Guess",
+    "discount_percent": null,
+    "title": "Style Into the New Year",
+    "categories": "Accessories & Bags, Clothing, Footwear, Gifting , Menswear, Womenswear",
+    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/guess/"
   },
   {
     "brand": "Harry Rosen",
