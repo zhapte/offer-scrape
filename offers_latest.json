@@ -1,12 +1,5 @@
 [
   {
-    "brand": "Gap",
-    "discount_percent": 75,
-    "title": "Great Gap Sale Up to 75% Off*",
-    "categories": "Children, Clothing, Black Friday",
-    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/gap--percent/"
-  },
-  {
     "brand": "Browns",
     "discount_percent": 70,
     "title": "Up to 70% off*",
@@ -26,6 +19,13 @@
     "title": "50% off Storewide*",
     "categories": "Black Friday",
     "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/icebreaker/"
+  },
+  {
+    "brand": "L'Occitane En Provence",
+    "discount_percent": 40,
+    "title": "Up to 40% off*",
+    "categories": "Beauty, Gifting",
+    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/loccitane-1/"
   },
   {
     "brand": "Armani",
