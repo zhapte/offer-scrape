@@ -28,13 +28,6 @@
     "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/loccitane-1/"
   },
   {
-    "brand": "Armani",
-    "discount_percent": 30,
-    "title": "30% off entire purchase*",
-    "categories": "Luxury, Menswear, Womenswear",
-    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/armani/"
-  },
-  {
     "brand": "Jimmy Choo",
     "discount_percent": 25,
     "title": "25% off*",
@@ -68,5 +61,12 @@
     "title": "BOXING WEEK SALE",
     "categories": "Clothing, Footwear, Menswear",
     "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/harry-rosen/"
+  },
+  {
+    "brand": "La Vie en Rose",
+    "discount_percent": null,
+    "title": "2 for 1 on regular-priced items*",
+    "categories": "Gifting , Lingerie & Underwear",
+    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/la-vie-en-rose/"
   }
 ]
