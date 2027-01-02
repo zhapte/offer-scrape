@@ -7,20 +7,6 @@
     "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/browns/"
   },
   {
-    "brand": "Hour Passion",
-    "discount_percent": 60,
-    "title": "Up to 60% off*",
-    "categories": "Luxury, Jewellery & Watches",
-    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/hourpassionoffer/"
-  },
-  {
-    "brand": "Unknown",
-    "discount_percent": 50,
-    "title": "50% off Storewide*",
-    "categories": "Black Friday",
-    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/icebreaker/"
-  },
-  {
     "brand": "L'Occitane En Provence",
     "discount_percent": 40,
     "title": "Up to 40% off*",
@@ -42,11 +28,25 @@
     "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/kate-spade/"
   },
   {
-    "brand": "Arc'teryx",
+    "brand": "Michael Kors",
+    "discount_percent": 25,
+    "title": "Boxing Day Sale: Extra 25% Off*",
+    "categories": "Accessories & Bags, Clothing, Gifting , Jewellery & Watches",
+    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/michaelkorsoffer/"
+  },
+  {
+    "brand": "Moose Knuckles",
     "discount_percent": 20,
-    "title": "Extra 20% off select gear*",
-    "categories": "Accessories & Bags, Clothing, Footwear, Sportswear",
-    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/arcteryx/"
+    "title": "Moose Knuckles: Extra 20% Off",
+    "categories": "Children, Clothing, Menswear, Womenswear",
+    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/moose-knuckles2/"
+  },
+  {
+    "brand": "Mountain Warehouse",
+    "discount_percent": 20,
+    "title": "Additional 20% off*",
+    "categories": "Accessories & Bags, Children, Clothing, Footwear, Sportswear, Childrenswear, Outdoors, Menswear, Womenswear",
+    "link": "https://www.mcarthurglen.com/en/outlets/ca/designer-outlet-vancouver/offers/mountain-warehouse/"
   },
   {
     "brand": "Guess",
